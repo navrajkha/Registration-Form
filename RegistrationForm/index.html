@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cointainer">
+      <header>
+        <h1>Nepal Business collage</h1>
+        <p>BIT 3rd Semester</p>
+        <p>Student Registration Form</p>
+      </header>
+      <section class="form-cointainer">
+        <form id="registration">
+          <div class="personal-information">
+            <h3>1. Personal Information</h3>
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your full name"
+              required
+            />
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="example@gamil.com"
+              required
+            />
+            <label for="number">Phone Number:</label>
+            <input type="number" id="number"  name= 'contact' placeholder="98XXXXXXXX" />
+            <label for="address">Address:</label>
+            <textarea
+              id="address"
+              cols="50"
+              rows="5"
+              name="address"
+              placeholder="Enter your current address"
+            ></textarea>
+            <label for="">Gender:</label>
+            <div class="gender">
+              <input type="radio" name="gender" value="male" id="male"/>
+              <label for="male">Male</label>
+              <input type="radio" name="gender" value="female" id="female"/>
+              <label for="female">Female</label>
+            </div>
+          </div>
+          <div class="details">
+            <h3>2. Academic Details</h3>
+            <label for="semester">Semester:</label>
+            <select id="semester" name="semester">
+              <option value="1st semester">1st Semester</option>
+              <option value="2nd semester">2nd Semester</option>
+              <option value="3rd semester">3rd Semester</option>
+              <option value="4th semester">4th Semester</option>
+              <option value="5th semester">5th Semester</option>
+              <option value="6th semester">6th Semester</option>
+              <option value="7th semester">7th Semester</option>
+              <option value="8th semester">8th Semester</option>
+            </select>
+            <label for="">Course:</label>
+            <div class="course">
+              <input type="radio" name="course" value="BIT" id="BIT"/>
+              <label for="BIT">BIT</label>
+              <input type="radio" name="course" value="BBA" id="BBA"/>
+              <label for="BBA">BBA</label>
+              <input type="radio" name="course" value="BHM" id="BHM"/>
+              <label for="BHM">BHM</label>
+            </div>
+            <label for="lcid">LCID:</label>
+            <input type="text" placeholder="Enter your LCID" id="lcid" name="LCID"/>
+          </div>
+          <div class="buttons">
+            <button type="submit">Submit Data</button>
+            <button type="reset">Clear Data</button>
+          </div>
+        </form>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

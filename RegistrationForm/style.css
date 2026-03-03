@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(255, 255, 255);
+}
+.cointainer {
+  font-family: "Poppins", sans-serif;
+}
+header {
+  background-color: rgb(5, 5, 198);
+  padding: 1rem 0;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+header p {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.form-cointainer {
+  padding: 1rem;
+}
+#registration {
+  width: 800px;
+  max-width: 100%;
+  background-color: white;
+  height: 100%;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  border-radius: 1rem;
+  box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgb(220, 214, 214);
+}
+.personal-information {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(220, 214, 214);
+  padding: 1rem;
+  border-radius: 0.5rem;
+ box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+h3 {
+  color: rgb(5, 5, 198);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+label {
+  margin: 0.3rem 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+input,
+textarea{
+  margin-bottom: 0.5rem;
+  padding: 0.8rem 0.5rem;
+  border-radius: 0.2rem;
+  border: 1px solid rgb(220, 214, 214);
+  outline: none;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+.gender {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+
+}
+.gender input {
+  margin-bottom: 0;
+
+}
+.gender label{
+  font-size: 1rem;
+  font-weight: 400;
+  cursor: pointer;
+
+}
+.gender #female {
+  margin-left: 20px;
+}
+.details {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(220, 214, 214);
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+select{
+    padding: 0.5rem;
+    border: 1px solid rgb(220, 214, 214);
+    outline: none;
+    border-radius: 0.2rem;
+    background: transparent;
+}
+.course{
+    display: flex;
+    gap: 5px;
+}
+.course input{
+    margin-bottom: 0;
+}
+.course #BBA, #BHM{
+  margin-left: 20px;
+}
+.course label{
+  font-size: 1rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+button{
+    padding: 0.7rem 0.9rem;
+    border-radius: 0.2rem;
+    border: none;
+    margin-top: 1.2rem;
+    color: #fff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+button[type='submit']{
+    background-color: green;
+}
+button[type='submit']:hover{
+    background-color: rgb(1, 85, 1);
+}
+button[type='reset']{
+    background-color: red;
+}
+button[type='reset']:hover{
+    background-color: rgb(194, 6, 6);
+}
